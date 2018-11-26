@@ -14,7 +14,7 @@
 
 ### Week 2
 
-* Monday: Today we got a lot of new requirements. We now have to migrate our deployed app from Heroku to AWS, create a mobile site and generally improve the look of the app, and add live chat functionality. In the morning we improved the visuals of our app by adding collapsibility to our navbar, completely changing the format for our posts, and showing comments on the posts index page. In the afternoon we struggled hard at deploying our app to AWS, getting errors left and right relating to ENV variables, rake commands, authentication, and so on. We did a lot of reading relating to setting up AWS Elastic Beanstalk in your local environment, and haven't managed to succeed just yet.
+* Monday 26/11: Today we got a lot of new requirements. We now have to migrate our deployed app from Heroku to AWS, create a mobile site and generally improve the look of the app, and add live chat functionality. In the morning we improved the visuals of our app by adding collapsibility to our navbar, completely changing the format for our posts, and showing comments on the posts index page. In the afternoon we struggled hard at deploying our app to AWS, getting errors left and right relating to ENV variables, rake commands, authentication, and so on. We did a lot of reading relating to setting up AWS Elastic Beanstalk in your local environment, and haven't managed to succeed just yet.
 
 * Tuesday: Did stuff
 * Wednesday: Did stuff
