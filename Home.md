@@ -8,7 +8,7 @@
 
 * Wednesday 21/11: We did a load of stuff on tightening up our site navigation - adding redirects, links between pages, and a navbar. We added comments and likes to posts on the site, but the likes had quite basic functionality (you could like a post infinitely and each like would reload the page). Comments were revamped from using the Commontator gem to using pure rails functionality.
 
-* Thursday 22/11: Added edit functionality to comments. Making unliking a post work.
+* Thursday 22/11: Added edit functionality to comments. Making unliking a post work. Exploring making likes work with JavaScript, jQuery.
 
 * Friday 23/11: Fixing edit and delete functionality with comments. Make edit function for comments disappear after 10 minutes. Made likes work using JavaScript instead of refreshing the page. Increased test coverage to 99%.
 
