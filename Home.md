@@ -6,7 +6,8 @@
 
 * Tuesday: Added Devise and Factory Bot. Added User class, plus functionality for editing and deleting a post. Test-drove development of the User model. Added user sign up feature. 
 
-* Wednesday: Did stuff
+* Wednesday: We did a load of stuff on tightening up our site navigation - adding redirects, links between pages, and a navbar. We added comments and likes to posts on the site, but the likes had quite basic functionality (you could like a post infinitely and each like would reload the page). Comments were revamped from using the Commontator gem to using pure rails functionality.
+
 * Thursday: Did stuff
 * Friday: Did stuff
 
