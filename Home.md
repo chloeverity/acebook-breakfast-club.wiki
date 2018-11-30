@@ -20,6 +20,6 @@
 
 * Wednesday 28/11: Fixing issues with our Travis CI. Fixing issues with CoffeeScript. Fixing issues with our Puma server. Trying to get our AWS deployed app to work with WebSockets, to enable our live chat feature to work. Adding a sticky footer to the page. Started working on the photo albums feature.
 
-* Thursday 29/11: Did stuff
+* Thursday 29/11: Designed the form for uploading a photo. Added a placeholder user profile picture. Finished the routes for the photo album feature. View for an individual album. Photo albums work locally, but not when deployed. Decision to move back to Heroku, as our AWS instance failed again.
 
-* Friday 30/11: Did stuff
+* Friday 30/11: Trying to fix Heroku. Fixed Heroku. Photo albums feature working on deployed app. Team reflections. Updating the README. Writing the presentation.
