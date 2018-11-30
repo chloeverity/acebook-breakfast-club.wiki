@@ -16,8 +16,10 @@
 
 * Monday 26/11: Today we got a lot of new requirements. We now have to migrate our deployed app from Heroku to AWS, create a mobile site and generally improve the look of the app, and add live chat functionality. In the morning we improved the visuals of our app by adding collapsibility to our navbar, completely changing the format for our posts, and showing comments on the posts index page. In the afternoon we struggled hard at deploying our app to AWS, getting errors left and right relating to ENV variables, rake commands, authentication, and so on. We did a lot of reading relating to setting up AWS Elastic Beanstalk in your local environment, and haven't managed to succeed just yet.
 
-* Tuesday: Today we successfully implemented the live chat feature, using ActionCable and some CoffeeScript for dynamically rendering chat messages. This involved a LOT of reading about ActionCable, and a few online tutorials to help us. We also finally managed to deploy our app to AWS! The configuration took such a long time but it eventually worked, and our Heroku database was migrated successfully to the new environment.
+* Tuesday 27/11: Today we successfully implemented the live chat feature, using ActionCable and some CoffeeScript for dynamically rendering chat messages. This involved a LOT of reading about ActionCable, and a few online tutorials to help us. We also finally managed to deploy our app to AWS! The configuration took such a long time but it eventually worked, and our Heroku database was migrated successfully to the new environment.
 
-* Wednesday: Did stuff
-* Thursday: Did stuff
-* Friday: Did stuff
+* Wednesday 28/11: Fixing issues with our Travis CI. Fixing issues with CoffeeScript. Fixing issues with our Puma server. Trying to get our AWS deployed app to work with WebSockets, to enable our live chat feature to work. Adding a sticky footer to the page. Started working on the photo albums feature.
+
+* Thursday 29/11: Did stuff
+
+* Friday 30/11: Did stuff
